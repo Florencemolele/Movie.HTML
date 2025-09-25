@@ -115,6 +115,11 @@ td {
 }
 
 /* 🎭 Character Table */
+.responsive-table {
+  overflow-x: auto;
+  margin-inline: 1rem;
+}
+
 .character-table {
   width: 90%;
   margin: 1.5rem auto 2rem;
